@@ -22,9 +22,9 @@ public class day1 {
 
 	private static HashMap<Integer, Integer> getFrequencyMap() {
 		List<Integer> ids = new ArrayList<>();
-		String input_file_name = "2026/day_1_1.txt";
-		File input_file = new File(input_file_name);
-		try(var fileReader = new Scanner(input_file)) {
+		String inputFileName = "2026/day_1_1.txt";
+		File inputFile = new File(inputFileName);
+		try(var fileReader = new Scanner(inputFile)) {
 			while(fileReader.hasNext())
 				ids.add(Integer.parseInt(fileReader.nextLine()));
 		} catch (FileNotFoundException e){
